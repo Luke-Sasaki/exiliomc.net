@@ -1,0 +1,50 @@
+<!doctype html>
+<html lang="pt-BR">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta name="description" content="Registre seu voto pelo ExilioMC." />
+    <meta name="theme-color" content="#101011" />
+    <title>Votar — ExilioMC</title>
+    <link rel="icon" href="/assets/images/favicon.svg" type="image/svg+xml" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=Bungee&family=DM+Sans:wght@400;500;600;700&family=Space+Grotesk:wght@500;600;700&display=swap" rel="stylesheet" />
+    <link rel="stylesheet" href="/assets/css/styles.css" />
+    <link rel="stylesheet" href="/assets/css/content-pages.css" />
+    <script src="/assets/js/config.js" defer></script>
+    <script src="/assets/js/vote.js" defer></script>
+    <script src="/assets/js/script.js" defer></script>
+  </head>
+  <body>
+    <header class="site-header"><div class="container header-content">
+      <a class="brand" href="/home/" aria-label="ExilioMC, início"><span class="brand-mark" aria-hidden="true"><svg viewBox="0 0 32 32" fill="none"><path d="M16 2 29 9.5v13L16 30 3 22.5v-13L16 2Z" fill="currentColor"/><path d="m16 2 13 7.5L16 17 3 9.5 16 2Z" fill="#ffd06a"/><path d="M16 17v13l13-7.5v-13L16 17Z" fill="#f04c2f"/><path d="M3 9.5v13L16 30V17L3 9.5Z" fill="#bd392b"/></svg></span><span>EXILIO<span class="brand-dot">MC</span></span></a>
+      <button class="menu-toggle" type="button" aria-expanded="false" aria-controls="primary-navigation" aria-label="Abrir menu"><span></span><span></span></button>
+      <nav class="navigation" id="primary-navigation" aria-label="Navegação principal"><a href="/mundos/">Mundos</a><a href="/jogar/">Como jogar</a><a href="/loja/">Loja</a><a href="/wiki/">Wiki</a><a href="/regras/">Regras</a><a class="nav-cta" href="/vote/" aria-current="page">Votar <span aria-hidden="true">↗</span></a></nav>
+    </div></header>
+    <main class="content-main">
+      <section class="page-hero"><div class="container"><div class="eyebrow"><span class="status-dot"></span> UM VOTO A CADA 24 HORAS POR IP</div><h1>Vote no <span>ExilioMC</span></h1><p>Escolha o mundo que quer apoiar e informe seu nickname do Minecraft. O limite é de um voto por endereço IP a cada 24 horas.</p></div></section>
+      <section class="content-wrap"><div class="container">
+        <div class="notice"><span class="notice-icon" aria-hidden="true">!</span><span><strong>Nickname não é autenticação.</strong> Esta versão registra o nome informado, mas não confirma que você controla essa conta. Não há recompensa automática vinculada ao voto.</span></div>
+        <form class="content-card vote-form" id="vote-form">
+          <label for="vote-world">Mundo que deseja apoiar</label>
+          <select id="vote-world" name="world" required>
+            <option value="" selected disabled>Escolha um mundo</option>
+            <option value="red">Survival Red</option>
+            <option value="blue">Survival Blue</option>
+            <option value="eden">Hardcore Éden</option>
+            <option value="vigridr">Semi-Anarquia Vígríðr</option>
+          </select>
+          <label for="player-name">Nickname Java</label>
+          <input id="player-name" name="username" type="text" minlength="3" maxlength="16" pattern="[A-Za-z0-9_]{3,16}" autocomplete="off" required placeholder="SeuNick" />
+          <span class="form-help">Use o nickname exato da sua conta Java (3 a 16 letras, números ou _).</span>
+          <div id="turnstile-widget" class="turnstile-slot" aria-label="Verificação anti-robô"></div>
+          <button class="button button-primary" id="vote-submit" type="submit" disabled>Registrar voto</button>
+          <p class="vote-status" id="vote-status" role="status" aria-live="polite">A votação ainda precisa ser ativada pelo administrador.</p>
+        </form>
+        <p class="content-footer-note">O IP não é armazenado em texto puro; um hash é usado para aplicar o intervalo de 24 horas e relacionar os registros. O nickname informado não prova a identidade da conta.</p>
+      </div></section>
+    </main>
+    <footer class="site-footer"><div class="container footer-content"><a class="brand footer-brand" href="/home/"><span class="brand-mark" aria-hidden="true"><svg viewBox="0 0 32 32" fill="none"><path d="M16 2 29 9.5v13L16 30 3 22.5v-13L16 2Z" fill="currentColor"/><path d="m16 2 13 7.5L16 17 3 9.5 16 2Z" fill="#ffd06a"/><path d="M16 17v13l13-7.5v-13L16 17Z" fill="#f04c2f"/><path d="M3 9.5v13L16 30V17L3 9.5Z" fill="#bd392b"/></svg></span><span>EXILIO<span class="brand-dot">MC</span></span></a><span class="footer-copy">Quatro mundos, uma rede: ExilioMC.</span><div class="footer-links"><a href="/mundos/">Mundos</a><a href="/jogar/">Como jogar</a></div></div></footer>
+  </body>
+</html>

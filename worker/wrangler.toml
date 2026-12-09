@@ -1,0 +1,17 @@
+name = "exiliomc-votes"
+main = "index.js"
+compatibility_date = "2026-12-09"
+workers_dev = false
+
+routes = [
+  { pattern = "api.exiliomc.net", custom_domain = true }
+]
+
+[vars]
+ALLOWED_ORIGIN = "https://site.exiliomc.net"
+TURNSTILE_HOSTNAME = "site.exiliomc.net"
+
+[[d1_databases]]
+binding = "DB"
+database_name = "exiliomc-votes"
+database_id = "PREENCHER_COM_O_ID_DO_D1"
